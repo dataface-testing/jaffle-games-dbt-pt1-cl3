@@ -1,0 +1,133 @@
+title: Jaffle Games Portfolio
+text: "Aug 1, 2025 to Aug 5, 2026. August 2026 is a partial month."
+queries:
+  monthly:
+    type: values
+    columns: ["month", "monthly_active_players", "net_revenue_usd"]
+    values:
+      - ["2025-08-01", 10, 19.99]
+      - ["2025-09-01", 13, 22.98]
+      - ["2025-10-01", 15, 177.9]
+      - ["2025-11-01", 26, 90.94]
+      - ["2025-12-01", 26, 24.99]
+      - ["2026-01-01", 22, 202.89]
+      - ["2026-02-01", 20, 119.91]
+      - ["2026-03-01", 22, 299.84]
+      - ["2026-04-01", 23, 205.81]
+      - ["2026-05-01", 25, 450.79]
+      - ["2026-06-01", 34, 364.8]
+      - ["2026-07-01", 40, 582.69]
+      - ["2026-08-01", 15, 241.85]
+  streams:
+    type: values
+    columns: ["month", "stream", "revenue_usd"]
+    values:
+      - ["2025-08-01", "DLC", 0.0]
+      - ["2025-08-01", "IAP", 0.0]
+      - ["2025-08-01", "Premium", 19.99]
+      - ["2025-08-01", "Refunds and chargebacks", 0.0]
+      - ["2025-08-01", "Season pass", 0.0]
+      - ["2025-09-01", "DLC", 0.0]
+      - ["2025-09-01", "IAP", 22.98]
+      - ["2025-09-01", "Premium", 0.0]
+      - ["2025-09-01", "Refunds and chargebacks", 0.0]
+      - ["2025-09-01", "Season pass", 0.0]
+      - ["2025-10-01", "DLC", 0.0]
+      - ["2025-10-01", "IAP", 102.93]
+      - ["2025-10-01", "Premium", 64.98]
+      - ["2025-10-01", "Refunds and chargebacks", 0.0]
+      - ["2025-10-01", "Season pass", 9.99]
+      - ["2025-11-01", "DLC", 0.0]
+      - ["2025-11-01", "IAP", 50.96]
+      - ["2025-11-01", "Premium", 39.98]
+      - ["2025-11-01", "Refunds and chargebacks", -9.99]
+      - ["2025-11-01", "Season pass", 9.99]
+      - ["2025-12-01", "DLC", 0.0]
+      - ["2025-12-01", "IAP", 0.0]
+      - ["2025-12-01", "Premium", 24.99]
+      - ["2025-12-01", "Refunds and chargebacks", 0.0]
+      - ["2025-12-01", "Season pass", 0.0]
+      - ["2026-01-01", "DLC", 14.99]
+      - ["2026-01-01", "IAP", 67.95]
+      - ["2026-01-01", "Premium", 109.96]
+      - ["2026-01-01", "Refunds and chargebacks", -9.99]
+      - ["2026-01-01", "Season pass", 19.98]
+      - ["2026-02-01", "DLC", 0.0]
+      - ["2026-02-01", "IAP", 109.92]
+      - ["2026-02-01", "Premium", 0.0]
+      - ["2026-02-01", "Refunds and chargebacks", 0.0]
+      - ["2026-02-01", "Season pass", 9.99]
+      - ["2026-03-01", "DLC", 0.0]
+      - ["2026-03-01", "IAP", 115.89]
+      - ["2026-03-01", "Premium", 179.95]
+      - ["2026-03-01", "Refunds and chargebacks", -5.99]
+      - ["2026-03-01", "Season pass", 9.99]
+      - ["2026-04-01", "DLC", 9.99]
+      - ["2026-04-01", "IAP", 113.86]
+      - ["2026-04-01", "Premium", 79.97]
+      - ["2026-04-01", "Refunds and chargebacks", -27.98]
+      - ["2026-04-01", "Season pass", 29.97]
+      - ["2026-05-01", "DLC", 9.99]
+      - ["2026-05-01", "IAP", 226.87]
+      - ["2026-05-01", "Premium", 209.93]
+      - ["2026-05-01", "Refunds and chargebacks", -5.99]
+      - ["2026-05-01", "Season pass", 9.99]
+      - ["2026-06-01", "DLC", 26.98]
+      - ["2026-06-01", "IAP", 84.93]
+      - ["2026-06-01", "Premium", 214.93]
+      - ["2026-06-01", "Refunds and chargebacks", -9.99]
+      - ["2026-06-01", "Season pass", 47.95]
+      - ["2026-07-01", "DLC", 9.99]
+      - ["2026-07-01", "IAP", 150.85]
+      - ["2026-07-01", "Premium", 399.88]
+      - ["2026-07-01", "Refunds and chargebacks", -9.99]
+      - ["2026-07-01", "Season pass", 31.96]
+      - ["2026-08-01", "DLC", 133.89]
+      - ["2026-08-01", "IAP", 20.98]
+      - ["2026-08-01", "Premium", 94.97]
+      - ["2026-08-01", "Refunds and chargebacks", -7.99]
+      - ["2026-08-01", "Season pass", 0.0]
+  titles:
+    type: values
+    columns: ["title", "revenue_usd"]
+    values:
+      - ["Griddle Royale", 981.28]
+      - ["Crumb Rally", 491.82]
+      - ["Jaffle Quest", 444.87]
+      - ["Toastlands", 338.87]
+      - ["Neon Cabinet", 269.84]
+      - ["Marmalade Siege", 178.74]
+      - ["Preserve", 99.96]
+      - ["Batter Up!", 0.0]
+charts:
+  revenue:
+    title: Net Revenue by Month
+    query: monthly
+    type: line
+    x: month
+    y: net_revenue_usd
+  players:
+    title: Monthly Active Players
+    query: monthly
+    type: line
+    x: month
+    y: monthly_active_players
+  by_stream:
+    title: Net Revenue by Stream
+    query: streams
+    type: bar
+    x: month
+    y: revenue_usd
+    color: stream
+    style:
+      stack: zero
+  by_title:
+    title: Net Revenue by Title
+    query: titles
+    type: bar
+    x: title
+    y: revenue_usd
+rows:
+  - cols: [revenue, players]
+  - by_stream
+  - by_title
